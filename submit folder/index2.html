@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Rimsha Tariq · AI Agent Dashboard</title>
+  <!-- Tailwind CSS v3 + Font Awesome 6 + Google Fonts -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #f5f7fe 0%, #eef2ff 100%);
+    }
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 25px 35px -12px rgba(0, 0, 0, 0.15);
+    }
+    .project-link {
+      transition: all 0.2s;
+    }
+    .project-link:hover {
+      transform: translateY(-1px);
+    }
+    .badge-glow {
+      box-shadow: 0 2px 6px rgba(37, 39, 168, 0.2);
+    }
+  </style>
+</head>
+<body class="antialiased p-4 md:p-8">
+
+  <main class="max-w-5xl mx-auto">
+    <!-- main card (dashboard / profile card) -->
+    <div class="card-hover bg-white/40 backdrop-blur-sm rounded-3xl shadow-2xl overflow-hidden border border-white/30 transition-all duration-300">
+      
+      <!-- subtle gradient header line -->
+      <div class="h-2.5 bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500"></div>
+      
+      <div class="p-6 md:p-8 lg:p-10">
+        
+        <!-- ========== PROFILE HEADER ========== -->
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 border-b border-gray-100 pb-6 mb-6">
+          <div>
+            <h1 class="text-3xl md:text-4xl font-bold bg-gradient-to-r from-gray-800 to-gray-900 bg-clip-text text-transparent">Rimsha Tariq</h1>
+            <div class="flex flex-wrap items-center gap-x-5 gap-y-2 mt-2 text-navyblue-600">
+              <!-- ID badge -->
+              <div class="flex items-center gap-1.5 text-sm font-medium bg-gray-100/80 px-3 py-1 rounded-full">
+                <i class="fas fa-id-card text-indigo-500 text-xs"></i>
+                <span class="tracking-wide">NXAB100089</span>
+              </div>
+              <!-- email -->
+              <a href="mailto:ramishatariq13@gmail.com" class="flex items-center gap-1.5 text-sm hover:text-indigo-600 transition-colors duration-200">
+                <i class="fas fa-envelope text-gray-400"></i>
+                <span>[ramishatariq13@gmail.com]</span>
+              </a>
+              <!-- GitHub handle -->
+              <a href="#" class="flex items-center gap-1.5 text-sm hover:text-indigo-600 transition-colors duration-200">
+                <i class="fab fa-github text-gray-500"></i>
+                <span class="font-mono">RimshaKhan2345</span>
+              </a>
+            </div>
+          </div>
+          <!-- optional avatar placeholder / badge -->
+          <div class="hidden md:flex items-center gap-2 bg-indigo-50 px-4 py-2 rounded-2xl">
+            <i class="fas fa-robot text-indigo-500"></i>
+            <span class="text-sm font-medium text-indigo-800">AI Agent Dev</span>
+          </div>
+        </div>
+        
+        <!-- ========== PROJECTS SECTION ========== -->
+        <div class="mb-8">
+          <div class="flex items-center justify-between flex-wrap gap-3 mb-5">
+            <div class="flex items-center gap-3">
+              <h2 class="text-xl font-semibold tracking-tight text-gray-800">PROJECTS</h2>
+              <div class="bg-indigo-100 text-indigo-700 text-xs font-bold px-3 py-1 rounded-full shadow-sm badge-glow">
+                <i class="fas fa-code-branch mr-1 text-xs"></i> 6 PROJECTS
+              </div>
+            </div>
+            <!-- subtle agent tag -->
+            <div class="text-xs text-gray-400 bg-gray-50 px-3 py-1 rounded-full">
+              <i class="fas fa-microchip mr-1"></i> Agentic AI Projects
+            </div>
+          </div>
+          
+          <!-- projects list (dynamic layout, modern table alternative) -->
+          <div class="space-y-1">
+            <!-- 1. Tool-Calling AI Agent -->
+            <div class="group flex flex-col sm:flex-row sm:items-center sm:justify-between py-4 border-b border-gray-100 hover:bg-gray-50/60 rounded-xl px-3 -mx-3 transition-all duration-150">
+              <div class="flex items-center gap-3 mb-3 sm:mb-0">
+                <div class="w-7 h-7 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center text-xs font-bold">1</div>
+                <span class="font-medium text-gray-800 text-base">Tool-Calling AI Agent</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 ml-10 sm:ml-0">
+                <a href="c:\Users\USER\Videos\Captures\• Weather AI -Agent.mp4" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-4 py-1.5 rounded-full transition">
+                  <i class="fas fa-play-circle text-xs"></i> Video Demo
+                </a>
+                <a href="https://github.com/RimshaKhan2345/Tool-calling-agent.git" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 px-4 py-1.5 rounded-full transition">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+            
+            <!-- 2. AI Calculator Agent -->
+            <div class="group flex flex-col sm:flex-row sm:items-center sm:justify-between py-4 border-b border-gray-100 hover:bg-gray-50/60 rounded-xl px-3 -mx-3 transition-all duration-150">
+              <div class="flex items-center gap-3 mb-3 sm:mb-0">
+                <div class="w-7 h-7 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center text-xs font-bold">2</div>
+                <span class="font-medium text-gray-800 text-base">AI Calculator Agent</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 ml-10 sm:ml-0">
+                <a href="c:\Users\USER\Videos\Captures\AI Calculator.mp4" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-4 py-1.5 rounded-full transition">
+                  <i class="fas fa-play-circle"></i> Video Demo
+                </a>
+                <a href="https://github.com/RimshaKhan2345/Ai-Calculator-Agent.git" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 px-4 py-1.5 rounded-full transition">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+            
+            <!-- 3. Multi Tool Agent -->
+            <div class="group flex flex-col sm:flex-row sm:items-center sm:justify-between py-4 border-b border-gray-100 hover:bg-gray-50/60 rounded-xl px-3 -mx-3 transition-all duration-150">
+              <div class="flex items-center gap-3 mb-3 sm:mb-0">
+                <div class="w-7 h-7 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center text-xs font-bold">3</div>
+                <span class="font-medium text-gray-800 text-base">Multi Tool Agent</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 ml-10 sm:ml-0">
+                <a href="c:\Users\USER\Downloads\202605310217.mp4" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-4 py-1.5 rounded-full transition">
+                  <i class="fas fa-play-circle"></i> Video Demo
+                </a>
+                <a href="https://github.com/RimshaKhan2345/Multi-Tool-Agent.git" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 px-4 py-1.5 rounded-full transition">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+            
+            <!-- 4. RAG Assistant (Live Demo + GitHub) -->
+            <div class="group flex flex-col sm:flex-row sm:items-center sm:justify-between py-4 border-b border-gray-100 hover:bg-gray-50/60 rounded-xl px-3 -mx-3 transition-all duration-150">
+              <div class="flex items-center gap-3 mb-3 sm:mb-0">
+                <div class="w-7 h-7 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-xs font-bold">4</div>
+                <span class="font-medium text-gray-800 text-base">RAG Assistant</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 ml-10 sm:ml-0">
+                <a href="c:\Users\USER\Downloads\RAG-Chatbot.mp4" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-emerald-600 bg-emerald-50 hover:bg-emerald-100 px-4 py-1.5 rounded-full transition">
+                  <i class="fas fa-globe"></i> Live Demo
+                </a>
+                <a href="https://github.com/RimshaKhan2345/AI-Spec-Driven-book.git" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 px-4 py-1.5 rounded-full transition">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+            
+            <!-- 5. Autonomous Business Agent -->
+            <div class="group flex flex-col sm:flex-row sm:items-center sm:justify-between py-4 border-b border-gray-100 hover:bg-gray-50/60 rounded-xl px-3 -mx-3 transition-all duration-150">
+              <div class="flex items-center gap-3 mb-3 sm:mb-0">
+                <div class="w-7 h-7 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center text-xs font-bold">5</div>
+                <span class="font-medium text-gray-800 text-base">Autonomous Business Agent</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 ml-10 sm:ml-0">
+                <a href="c:\Users\USER\Downloads\Autonomous-agent.mp4" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-4 py-1.5 rounded-full transition">
+                  <i class="fas fa-play-circle"></i> Video Demo
+                </a>
+                <a href="https://github.com/RimshaKhan2345/Bronze-Tier-Ai-Employee.git" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 px-4 py-1.5 rounded-full transition">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+            
+            <!-- 6. Multi-Agent System -->
+            <div class="group flex flex-col sm:flex-row sm:items-center sm:justify-between py-4 border-b border-gray-100 hover:bg-gray-50/60 rounded-xl px-3 -mx-3 transition-all duration-150">
+              <div class="flex items-center gap-3 mb-3 sm:mb-0">
+                <div class="w-7 h-7 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center text-xs font-bold">6</div>
+                <span class="font-medium text-gray-800 text-base">Multi-Agent System</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-3 ml-10 sm:ml-0">
+                <a href="c:\Users\USER\Videos\Captures\career agent.mp4" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-indigo-600 bg-indigo-50 hover:bg-indigo-100 px-4 py-1.5 rounded-full transition">
+                  <i class="fas fa-play-circle"></i> Video Demo
+                </a>
+                <a href="https://github.com/RimshaKhan2345/Career-agent.git" class="project-link inline-flex items-center gap-1.5 text-sm font-medium text-gray-700 bg-gray-100 hover:bg-gray-200 px-4 py-1.5 rounded-full transition">
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- ========== DASHBOARD SUBMISSION INFO + ACTIVITY STATUS ========== -->
+        <div class="mt-8 pt-5 border-t border-gray-200/70 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 bg-gradient-to-r from-gray-50 to-white rounded-2xl p-4 -mx-1">
+          <div class="flex items-center gap-3 flex-wrap">
+            <div class="flex items-center gap-2 bg-white shadow-sm rounded-full px-4 py-2">
+              <i class="fas fa-id-card text-indigo-500"></i>
+              <span class="text-sm font-mono font-medium text-gray-700">Rimsha Tariq</span>
+              <span class="text-gray-400">|</span>
+              <span class="text-sm font-mono text-gray-600">NXAB100089</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <i class="fas fa-chalkboard-user text-indigo-400"></i>
+              <span class="text-sm font-medium text-gray-700">Agentic AI Agents Submission Dashboard</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 text-xs text-gray-500 bg-gray-100/70 px-3 py-1.5 rounded-full">
+            <i class="fas fa-sync-alt text-indigo-400 text-[11px]"></i>
+            <span>Live Agentic Ecosystem</span>
+            <i class="fas fa-circle text-[6px] text-emerald-500 mx-1"></i>
+            <span>Active</span>
+          </div>
+        </div>
+        
+        <!-- optional extra: agent tooltip / micro info (just like original design nuance) -->
+        <div class="mt-5 flex justify-end text-[11px] text-gray-400 items-center gap-2">
+          <i class="fas fa-robot"></i>
+          <span>6 intelligent agents · tool-calling · RAG pipeline</span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- subtle footer attribution (optional) clean -->
+    <div class="text-center text-xs text-gray-400 mt-6 opacity-70">
+      <i class="fas fa-terminal mr-1"></i> AI Agent Portfolio • Video demos & GitHub ready
+    </div>
+  </main>
+</body>
+</html>
